@@ -16,5 +16,5 @@ https://en.wikipedia.org/wiki/With_great_power_comes_great_responsibility
 
 με τα παρακάτω λινκ έχετε πρόσβαση στην πρόσκληση
 
-https://github.com/ioniodi/site-gr/invitations
+https://github.com/ioniodi/sitegr/invitations
 https://github.com/ioniodi/minimal-ionio/invitations
