@@ -12,7 +12,7 @@
 - [ ] Προσθήκη των επίτιμων και των απόφοιτων διδακτορικών στον φάκελο _people
 - [ ] Μεταφορά κώδικα προς το μινιμαλ-ιονιο π.χ., λίστα καθηγητών
 - [ ] Προσθήκη λινκ σε σελίδα καθηγητή από το μάθημα του
-- [ ] Ενημέρωση των κατηγοριών και των ετικετών των ανακοινώσεων σύμφωνα με την αντίστοιχη [λίστα](https://github.com/ioniodi/site-gr/wiki/%CE%91%CF%81%CF%87%CE%B9%CF%84%CE%B5%CE%BA%CF%84%CE%BF%CE%BD%CE%B9%CE%BA%CE%AE-%CF%84%CE%B7%CF%82-%CF%80%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B9%CF%82-%CE%B1%CE%BD%CE%B1%CE%BA%CE%BF%CE%B9%CE%BD%CF%8E%CF%83%CE%B5%CE%B9%CF%82-(categories,-tags)). 
+- [ ] Ενημέρωση των κατηγοριών και των ετικετών των ανακοινώσεων σύμφωνα με την αντίστοιχη [λίστα](https://github.com/ioniodi/sitegr/wiki/%CE%91%CF%81%CF%87%CE%B9%CF%84%CE%B5%CE%BA%CF%84%CE%BF%CE%BD%CE%B9%CE%BA%CE%AE-%CF%84%CE%B7%CF%82-%CF%80%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B9%CF%82-%CE%B1%CE%BD%CE%B1%CE%BA%CE%BF%CE%B9%CE%BD%CF%8E%CF%83%CE%B5%CE%B9%CF%82-(categories,-tags)). 
 
 ## Εύκολα
 - [x] Δημιουργία αρχείων για την [συνεισφορά](https://help.github.com/en/github/building-a-strong-community/setting-guidelines-for-repository-contributors) και τα [αιτήματα](https://help.github.com/en/github/building-a-strong-community/creating-a-pull-request-template-for-your-repository) [παράδειγμα1](https://github.com/epidrome/cover-card/blob/master/.github/CONTRIBUTING.md)
