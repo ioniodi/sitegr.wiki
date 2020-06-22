@@ -1,7 +1,7 @@
 # Τεκμηρίωση του Netlify Content Managemet System (CMS)
 
 ## Απλός χρήστης
-Για να χρησιμοποιήσει κάποιος τις λειτουργίες του Netlify CMS, πρέπει πρώτα να μεταφερθεί στην σελίδα admin του [site-gr](https://quizzical-ardinghelli-f3016d.netlify.app/admin/). Στη συνέχεια, πρέπει να συνδεθεί στο Netlify (με τον Google λογαριασμό του), όπου του έχει γίνει πρόσκληση από τον διαχειριστή της σελίδας.
+Για να χρησιμοποιήσει κάποιος τις λειτουργίες του Netlify CMS, πρέπει πρώτα να μεταφερθεί στην σελίδα admin του [sitegr](https://quizzical-ardinghelli-f3016d.netlify.app/admin/). Στη συνέχεια, πρέπει να συνδεθεί στο Netlify (με τον Google λογαριασμό του), όπου του έχει γίνει πρόσκληση από τον διαχειριστή της σελίδας.
 
 ![image](https://user-images.githubusercontent.com/22667836/81348490-d1712900-90c6-11ea-8235-781cfb79026e.png)
 
