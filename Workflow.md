@@ -15,7 +15,7 @@
 **Ολοκληρώνοντας θα πρέπει να έχετε 2 νέα αποθετήρια. "your-username"/site-gr και "your-username"/minimal-ionio καθώς και ένα deployment του "your-username"/site-gr στο netlify.**  
   
 Υπάρχουν διάφοροι τρόποι με τους οποίους μπορεί κάποιος να δουλέψει στην ιστοσελιδα, στο θέμα ή και στα δύο αποθετήρια ταυτόχρονα. Το ποιος είναι ο πιο κατάλληλος τρόπος έχει να κάνει συνήθως με την φύση του ζητουμένου χώρις όμως αυτό να σημαίνει οτι δεν μπορείτε να επιλέξετε όποιον θέλετε. Τα προτεινόμενα workflows ανήκουν στις εξής κατηγορίες:  
-- [Αλλαγή στο sitegr](https://github.com/ioniodi/sitegr/wiki/_new#%CE%91%CE%BB%CE%BB%CE%B1%CE%B3%CE%AE-%CF%83%CF%84%CE%BF-site-gr)
+- [Αλλαγή στο sitegr](https://github.com/ioniodi/sitegr/wiki/_new#%CE%91%CE%BB%CE%BB%CE%B1%CE%B3%CE%AE-%CF%83%CF%84%CE%BF-sitegr)
 - [Αλλαγή στο minimal-ionio](https://github.com/ioniodi/sitegr/wiki/_new#%CE%91%CE%BB%CE%BB%CE%B1%CE%B3%CE%AE-%CF%83%CF%84%CE%BF-minimal-ionio) 
 - [Αλλαγή και στα δύο αποθετήρια (local setup)](https://github.com/ioniodi/sitegr/wiki/_new#%CE%91%CE%BB%CE%BB%CE%B1%CE%B3%CE%AE-%CE%BA%CE%B1%CE%B9-%CF%83%CF%84%CE%B1-%CE%B4%CF%8D%CE%BF-%CE%B1%CF%80%CE%BF%CE%B8%CE%B5%CF%84%CE%AE%CF%81%CE%B9%CE%B1)
   
