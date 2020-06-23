@@ -22,7 +22,7 @@
 
 Οδηγίες για την οργάνωση και την δομή των επιμέρους αρχείων:
 
-1. Αρχική: [Δυναμικό περιεχόμενο](https://github.com/ioniodi/sitegr/wiki/Dynamic-items-on-home-page), [βίντεο στο υπόβραθρο](https://github.com/ioniodi/sitegr/wiki/Video-background-on-home-page), κοινωνικά μέσα
+1. Αρχική: [Δυναμικό περιεχόμενο](https://github.com/ioniodi/sitegr/wiki/Dynamic-items-on-home-page), [βίντεο στο υπόβραθρο](https://github.com/ioniodi/sitegr/wiki/Video-background-on-home-page), [κοινωνικά μέσα](https://github.com/ioniodi/sitegr/wiki/Embedded-Timeline)
 
 2. [Επικοινωνία και χάρτες](https://github.com/ioniodi/sitegr/wiki/Contact-and-maps)
 
