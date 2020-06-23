@@ -34,6 +34,8 @@
 
 6. [Σελίδα λάθους και αυτόματης αναζήτησης](https://github.com/ioniodi/sitegr/wiki/404-error-page-search)
 
+7. [Συνδιδασκαλία](https://github.com/ioniodi/sitegr/wiki/Courses-Multiple-Authors)
+
 Στις [οδηγίες βαθμολόγησης](https://github.com/ioniodi/sitegr/wiki/Grading) θα βρείτε τα κριτήρια αξιολόγησης αυτής της εργασίας. Επίσης, υπάρχουν κάποιες [παλιές ιδέες για συνεισφορά](https://github.com/ioniodi/sitegr/wiki/Archived-issues).
 
 Στον πίνακα περιεχομένων δεξιά θα βρείτε τεκμηρίωση για περισσότερα ζητήματα. Αν θέλετε μπορείτε να [στείλετε νεες ή να βελτιώσετε υπάρχουσες οδηγίες](https://github.com/ioniodi/sitegr/wiki/Wiki-HowTo) για την τεκμηρίωση του έργου.
