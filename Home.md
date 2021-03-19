@@ -12,7 +12,7 @@
 
 1. [Μαθήματα](https://github.com/ioniodi/sitegr/wiki/Courses)
 
-2. [Ανακοινώσεις](https://github.com/ioniodi/sitegr/wiki/Posting-with-CMS-Netlify) και [ετικέτες](https://github.com/ioniodi/sitegr/wiki/Taxonomy)
+2. [Ανακοινώσεις για εξωτερικούς χρήστες χωρίς github](https://github.com/ioniodi/sitegr/wiki/Posting-with-CMS-Netlify) και [ετικέτες για ανακοινώσεις](https://github.com/ioniodi/sitegr/wiki/Taxonomy)
 
 3. Προσωπικό
 
