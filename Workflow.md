@@ -10,7 +10,7 @@
 3. Πλοηγήστε στο [Netlify](https://www.netlify.com/) και φτιάχνετε λογαριασμό.  
 4. Αφού συνδεθείτε στον λογαριασμό σας, κάνετε deploy την ιστοσελίδα επιλέγοντας "New site from git" και στην συνέχεια κάνετε authenticate στον github λογαριασμό σας και επιλέγετε το fork που δημιουργήσατε πριν.  
 5. Πίσω στο github κάνετε επίσης fork το αποθετήριο του θέματος [minimal-ionio](https://github.com/ioniodi/minimal-ionio)    
-6. Tέλος πλοηγηθείτε στο fork του site-gr στο branch demo-branch και κάντε edit το _config.yml αλλάζοντας το `remote_theme : ioniodi/minimal-ionio` σε `remote_theme : "your-username"/minimal-ionio`.  
+6. Tέλος πλοηγηθείτε στο fork του site-gr στο branch demo-branch και κάντε edit το _config.yml αλλάζοντας το `remote_theme : ioniodi/minimal-ionio` σε `remote_theme : "your-username"/minimal-ionio@"your-minimal-ionio-branch-name"`.  
   
 **Ολοκληρώνοντας θα πρέπει να έχετε 2 νέα αποθετήρια. "your-username"/site-gr και "your-username"/minimal-ionio καθώς και ένα deployment του "your-username"/site-gr στο netlify.**  
   
