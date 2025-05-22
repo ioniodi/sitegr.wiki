@@ -36,6 +36,10 @@
 
 7. [Συνδιδασκαλία](https://github.com/ioniodi/sitegr/wiki/Courses-Multiple-Authors)
 
+Εργαλεία υποστήριξης GitHub Actions
+
+1. [Merge monitor]()
+
 Στις [οδηγίες βαθμολόγησης](https://github.com/ioniodi/sitegr/wiki/Grading) θα βρείτε τα κριτήρια αξιολόγησης αυτής της εργασίας. Επίσης, υπάρχουν κάποιες [παλιές ιδέες για συνεισφορά](https://github.com/ioniodi/sitegr/wiki/Archived-issues).
 
 Στον πίνακα περιεχομένων δεξιά θα βρείτε τεκμηρίωση για περισσότερα ζητήματα. Αν θέλετε μπορείτε να [στείλετε νεες ή να βελτιώσετε υπάρχουσες οδηγίες](https://github.com/ioniodi/sitegr/wiki/Wiki-HowTo) για την τεκμηρίωση του έργου.
